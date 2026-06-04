@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('../styles/reset.css');
+@import url('../styles/md/theme.css');
+
+body {
+    @apply bg-md-dark-background;
+    @apply text-md-dark-on-background;
+    @apply selection:text-md-dark-on-tertiary selection:bg-md-dark-tertiary;
+}
+
+body.light {
+    @apply bg-md-light-background;
+    @apply text-md-light-on-background;
+    @apply selection:text-md-light-on-tertiary selection:bg-md-light-tertiary;
+}
+
+body, *:hover, *:focus, *:active {
+    @apply transition-colors;
+}

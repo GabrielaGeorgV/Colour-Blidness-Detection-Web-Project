@@ -1,0 +1,21 @@
+﻿# generated folders accidentally moved into this directory
+_ignored_generated_files/
+
+# frontend
+**/node_modules/
+**/.next/
+**/out/
+**/.env
+**/.env.local
+**/.env.development
+
+# java / gradle
+**/build/
+**/.gradle/
+**/bin/
+
+# editor/system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
